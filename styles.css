@@ -1,0 +1,14 @@
+*{
+    background-color: blanchedalmond;
+    box-sizing: border-box;
+}
+
+h1{
+    background-color: rgb(228, 192, 139);
+    color: brown;
+    width: 700px; 
+    height: auto;
+    margin: 40px auto;
+    border: 3px;
+    border-color:aquamarine;
+}
